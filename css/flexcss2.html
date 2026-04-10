@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex2</title>
+    <style>
+        * {
+            margin: 0%;
+            padding: 0%;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+        }
+
+        .mainparent {
+            height: 100%;
+            padding: 40px;
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            height: 400px;
+            width: 400px;
+            background-color: aqua;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 20px;
+            border-radius: 8%;
+
+        }
+
+        .imgdiv {
+            height: 170px;
+            width: 170px;
+            background-color: rgb(4, 145, 98);
+            border-radius: 100px;
+            display: flex;
+            overflow: hidden;
+
+        }
+
+        .imgdiv img {
+            width: 100%;
+            object-fit: cover;
+        }
+
+        h2 {
+            font-size: 2rem;
+            padding-left: 50px;
+            display: flex;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        h2 a {
+            font-size: 1rem;
+            padding-left: 10px;
+        }
+
+        h2 a img {
+            height: 40px;
+            padding-left: 20px;
+           background-size: 0%;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="mainparent">
+        <div class="card">
+            <div class="imgdiv">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.UAnnnD5MatZZGRmKa_5NugHaE8?pid=Api&P=0&h=180" alt="img">
+            </div>
+            <h2>Sunder Pichai
+                <a href="https://www.google.com" target="_blank">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.sK4QgjoDn4yQ048PmrTuGQHaFu?pid=Api&P=0&h=180"
+                        alt="Google Logo">
+                </a>
+            </h2>
+            <p>Pichai began his career as a materials engineer. Following a short stint at the management consulting
+                firm McKinsey & Co., Pichai joined Google in 2004,[4] where he led the product management and innovation
+                efforts for a suite of Google's client software products, including Google Chrome and ChromeOS, as well
+                as being largely responsible for Google Drive.</p>
+        </div>
+
+        <div class="card">
+            <div class="imgdiv">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.m0VzS2b-fUD6R46s3KLB4QHaEI?pid=Api&P=0&h=180" alt="img">
+            </div>
+            <h2>TIM COOK
+                <a href="https://www.apple.com" target="_blank">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.rfCBYwlExozZeTx0V02UGgHaHa?pid=Api&P=0&h=180" alt="Apple Logo">
+                </a>
+            </h2>
+            <p>Timothy Donald Cook (born November 1, 1960)[1] is an American business executive who has been the chief
+                executive officer (CEO) of Apple since 2011. He had previously been the company's chief operating
+                officer under its co-founder Steve Jobs.[2] Cook joined Apple in March 1998 as a senior vice president
+                for worldwide operations, and then as vice president for worldwide sales and operations. </p>
+        </div>
+
+        <div class="card">
+            <div class="imgdiv">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.rgCzAnaVRjOmMelebdwqqgHaFi?pid=Api&P=0&h=180" alt="img">
+            </div>
+            <h2>Ajit Mohan
+               <a href="https://www.hotstar.com" target="_blank">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.tVLsKZXUjNGbZ45xw2ltcQHaF8?pid=Api&P=0&h=180" alt="Hotstar Logo" width="120">
+</a>
+            </h2>
+            <p>Ajit Mohan is an Indian technology executive who is currently serving as the Chief Business Officer [2]
+                of Snap Inc.[3] Previously, he was the President for the Asia-Pacific operations.[4][5] He was also vice
+                president and managing director of Meta India (formerly Facebook India) and the chief executive officer
+                of Star India's streaming media platform Hotstar. Mohan was a consultant for the firms Arthur D.</p>
+        </div>
+
+        <div class="card">
+            <div class="imgdiv">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.YHYgk25lsGdvhhvFhZNr2QHaE8?pid=Api&P=0&h=180" alt="img">
+            </div>
+            <h2>Susan Diane
+                <a href="https://www.youtube.com" target="_blank">
+    <img src="https://up.yimg.com/ib/th/id/OIP.S-w2Sl_v4lziSrbniZgJoQHaHa?pid=Api&rs=1&c=1&qlt=95&w=95&h=95" alt="YouTube Logo" width="120">
+</a>
+            </h2>
+            <p>Susan Diane Wojcicki (/wuːˈtʃɪtski/ woo-CHITS-kee;[1] July 5, 1968 – August 9, 2024) was an American
+                business executive who was the chief executive officer of YouTube from 2014 to 2023. Her net worth was
+                estimated at $765 million in 2022.[2].</p>
+        </div>
+
+        <div class="card">
+            <div class="imgdiv">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.OB_YtTsQGtUs8g4a5PhCCQHaHa?pid=Api&P=0&h=180" alt="img">
+            </div>
+            <h2>Mark Elliot
+                <a href="https://www.facebook.com" target="_blank">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.ENIq-U2iyx2c51zh5Hv5aAHaHa?pid=Api&P=0&h=180" alt="Facebook Logo" width="100">
+</a>
+            </h2>
+            <p>Mark Elliot Zuckerberg (/ˈzʌkərbɜːrɡ/; born May 14, 1984) is an American businessman and programmer who
+                co-founded the social media service Facebook and its parent company Meta Platforms. He serves as its
+                chairman, chief executive officer (CEO), and controlling shareholder.</p>
+        </div>
+
+        <div class="card">
+            <div class="imgdiv">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.VggOsWHx8FLET1s_a_dk8QHaHA?pid=Api&P=0&h=180" alt="img">
+            </div>
+            <h2>Yiming zhang
+             <a href="https://www.tiktok.com" target="_blank">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.4GRV8yVr0ty7xnMyJCOHcwHaJl?pid=Api&P=0&h=180" alt="TikTok Logo" width="100">
+</a>
+            </h2>
+            <p>hang Yiming (Chinese: 张一鸣; born 1 April 1983) is a Chinese Internet entrepreneur. He founded ByteDance in
+                2012, developed the news aggregator Toutiao and the video sharing platform Douyin (internationally known
+                as TikTok). Zhang is one of the richest individuals in the world, with an estimated net worth of US$65.5
+                billion as of May 2025, according to Forbes.[1][2] On 4 November 2021. </p>
+        </div>
+
+
+    </div>
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shadow</title>
+
+    <style>
+      .main{
+        height: 700px;
+        width: 1600px;
+        background-color: rgb(239, 233, 233);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        flex-wrap: wrap;
+      }
+      .child{
+        height: 400px;
+        width: 300px;
+        background-color: rgb(127, 120, 120);
+        box-shadow: 15px 8px 15px 2px rgb(15, 14, 14);
+        transition: 0.5s ease-in-out;
+        
+      }
+      .child:hover{
+        transform: scale(1.1);
+      }
+      img{
+         height: 400px;
+        width: 300px;
+      }
+     h1{
+  position: absolute;
+  top: 20px;         
+  left: 50%;
+  transform: translateX(-40%);
+  text-align: center;
+  border: 2px solid black;
+ padding: 10px 25px;
+}
+
+    </style>
+</head>
+<body>
+    
+    <div class="main">
+     <h1>Latest launches in Mobiles & Accessories</h1>
+  <div class="child"><img src="https://m.media-amazon.com/images/G/31/img24/Wireless/jkknnet/iQOO15/Apex/V4/iQOO_15_APEX_TDOW.png" alt="img"></div>
+  <div class="child"><img src="https://m.media-amazon.com/images/G/31/img23/Wireless/rohimak/SSG_BAU/S26_ultra_580x740.png" alt="img"></div>
+  <div class="child"><img src="https://m.media-amazon.com/images/G/31/img24/Wireless/debarsh/iPhone_17_Pro_580x740_MPMM.png" alt="img"></div>
+  <div class="child"><img src="https://m.media-amazon.com/images/G/31/img23/Wireless/Isha/Xiaomi/Xiaomi17series/17/sale/XIAOMI_17_Ultra_2.png" alt="img"></div>
+  
+    </div>
+
+
+
+</body>
+</html>

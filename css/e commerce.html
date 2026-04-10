@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E commerce</title>
+    <style>
+
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+            overflow-x: hidden;   
+            overflow-y: auto;     
+        }
+         .container {
+            height: 100vh;
+            width: 100vw;
+            background-color: antiquewhite;
+            flex-wrap: wrap;
+            object-fit: cover;
+        }
+        .header {
+            height: 14%;
+            width: 100%;
+            display: flex;
+            background-color: rgb(16, 0, 33);
+            justify-content: space-between;
+            
+
+        }
+        .logocontainer {
+            display: flex;
+            object-fit: cover;
+            object-position: top;
+            padding-left: 50px;
+        }
+
+
+        .header img {
+             height: 90px;
+            border-radius: 80%;
+            padding: 6px;
+        }
+        .nav {
+            display: flex;
+            height: 100%;
+            width: 40%;
+            justify-content: center;
+            gap: 20px;
+            list-style: none;
+            align-items: center;
+          
+        }
+         a {
+            font-size: 1.3rem;
+            padding: 5px;
+            text-decoration: none;
+            color: black;
+              color: white;
+              transition: 0.5s ease-in-out;
+              
+        }
+        a:hover{
+            color: green;
+        }
+                    /* *************main************** */
+
+      .hero{
+        height: 650px;
+        width: 100%;
+        background-color: rgb(90, 68, 112);
+        display: flex;
+        background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+        url(https://tse4.mm.bing.net/th/id/OIP.D0Gj0NdqffVl_uIMmAFaGwHaEn?pid=Api&P=0&h=180);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+      }
+       .heroleft{
+        height: 650px;
+        width: 50%;
+        /* background-color: #83b022; */
+        padding: 30px;
+        padding-top: 100px;
+         justify-content: center;
+         align-items: center;
+         text-align: center;
+       }
+       .heroRight{
+        height: 650px;
+        width: 50%;
+        /* background-color: #157f31; */
+        justify-content: center;
+        
+       }
+          
+       h1{
+         font-size: 3rem;
+         padding: 50px;
+         color: white;
+       }
+        
+       p{
+        font-size: 1.5rem;
+        color: white;
+       }
+       .heroRight {
+        display: flex;
+        justify-content: center;  
+        align-items: center;      
+      }
+
+       .imgcontainer img {
+        width: 100%;
+        height: 350px;
+        border-radius: 100%;
+       }
+         
+       /* *******************************About us ******************************** */
+
+       .aboutus{
+        height: 850px;
+        width: 100%;
+        background-color: rgb(108, 99, 99);
+          padding: 20px;
+       }
+       .aboutus h1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        color: black;
+        font-size: 4.5rem;
+        
+       }
+       .aboutus p{
+        color: black;
+        font-size: 1.8rem;
+        padding-top: 40px;
+        padding: 30px;
+       }
+       .aboutus h1:hover{
+        color: rgb(221, 213, 213);
+       }
+       .aboutus p:hover{
+        color: rgb(196, 184, 184);
+       }
+     
+.cardparent{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+}
+
+
+.about-card{
+    width: 300px;
+    height: 300px;
+    overflow: hidden; 
+    box-shadow: 10px 8px 10px 2px rgb(15, 14, 14);
+    border-radius: 5%;
+}
+
+
+.about-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: flex;
+}
+
+
+.about-card:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+/* 
+******************************Mens**************************** */
+ 
+
+.products{
+    height: 750px;
+    width: 100%;
+    text-align: center;
+    padding: 50px;
+    background-color: #4f3d3d;
+}
+
+.products h1{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        color: black;
+        font-size: 5rem;
+}
+.products h1:hover{
+        color: rgb(221, 213, 213);
+}
+
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding-top: 80px;
+}
+
+
+.card{
+    height: 400px;
+    width: 300px;
+    background: rgb(196, 180, 214);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    overflow: hidden;
+    transition: 0.3s;
+    border-radius: 20px;
+    box-shadow: 10px 8px 10px 2px rgb(15, 14, 14);
+}
+
+
+.card:hover{
+    transform: translatey(-10px);
+}
+
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: flex;
+    overflow: hidden;
+   
+}
+
+
+.card-body{
+    padding: 15px;
+}
+
+.card-body h2{
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card-body h3{
+    color: green;
+    margin-bottom: 10px;
+}
+
+.card-body p{
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+
+.card-body button{
+    padding: 8px 15px;
+    border: none;
+    background: black;
+    color: white;
+    transition: 0.3s;
+}
+
+.card-body button:hover{
+    background: green;
+}
+
+/* *************************Women ******************************* */
+   .product{
+        background-color: rgb(108, 99, 99);
+      height: 750px;
+      width: 100%;
+    text-align: center;
+    padding: 50px;
+   }
+
+   .product h1{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        color: black;
+        font-size: 5rem;
+}
+
+.product h1:hover{
+        color: rgb(221, 213, 213);
+}
+
+/* ************************************kids************************************** */
+ .product3{
+        background-color: rgb(62, 50, 50);
+      height: 750px;
+      width: 100%;
+    text-align: center;
+    padding: 50px;
+   }
+
+   .product3 h1{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        color: black;
+        font-size: 5rem;
+}
+
+.product3 h1:hover{
+        color: rgb(221, 213, 213);
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="header">
+        <div class="logocontainer">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.Bbn0FbHJqSsLZmQAFSzPVwHaHa?pid=Api&P=0&h=180" alt="img"></div>
+       
+            <div class="nav">
+                <a href="#herosec">Home</a>
+                <a href="#aboutsec">About</a>
+                <a href="#productssec">Men</a>
+                <a href="#productsec">Women</a>
+                <a href="#product3sec">Kids</a>
+            </div>
+        </div>
+       <main>
+        <section id="herosec" class="hero">
+         <div class="heroleft">
+            <h1>Shoes Shop</h1>
+            <p>A shoe shop is a place where different types of footwear are sold for people of all ages. It offers a wide variety of shoes such as formal shoes, casual shoes, sports shoes, sandals, and slippers. Customers visit the shop to find comfortable and stylish footwear according to their needs and preferences.</p>
+         </div>
+         <div class="heroRight">
+            
+                <div class="imgcontainer">
+                    <img src="https://img.freepik.com/premium-vector/shoes-store-design-vector-illustration_757652-17.jpg?w=2000" alt="img">
+                </div>
+        
+            
+         </div>
+        </section>
+       </main>
+    </div>
+           
+    <section id="aboutsec" class="aboutus">
+        <h1>About us</h1>
+        <p>Welcome to our Shoe Shop, your one-stop destination for stylish, comfortable, and affordable footwear. We are dedicated to providing high-quality shoes for men, women, and kids, suitable for every occasion.Our collection includes a wide range of footwear such as formal shoes, casual shoes, sports shoes, sandals, and slippers. We carefully select our products to ensure durability, comfort, and the latest trends in fashion.At our shop, customer satisfaction is our top priority. We aim to offer excellent service, a great shopping experience, and products that match your style and needs. Whether you're looking for everyday wear or something special, we have the perfect pair for you.</p>
+         
+       
+         <div class="cardparent">
+            <div class="about-card">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.3rh9AxQ3XcuKcBAi7MUEogHaEH?pid=Api&P=0&h=180" alt="img">
+            </div>
+
+            <div class="about-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.a2BhshbbSwdX5RHA7YytcAHaEs?pid=Api&P=0&h=180" alt="img">
+            </div>
+
+            <div class="about-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.npMc3LUAsRNv_KdRfuDpMAHaE8?pid=Api&P=0&h=180" alt="img">
+            </div>
+
+            <div class="about-card">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.KtmOvNcfeKm0Uc572ID6WQHaE7?pid=Api&P=0&h=180" alt="img">
+            </div>
+         </div>
+    </section>
+          
+     <section id="productssec" class="products">
+    <h1>Mens Shoes Collection</h1>
+
+    <div class="card-container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.byO2UhIHytWRm5914t_yyQHaHa?pid=Api&P=0&h=180" alt="Sneakers">
+            <div class="card-body">
+                <h2>Classic Sneaker</h2>
+                <h3>$399.99</h3>
+                <p>
+                    The classic sneakers intended for sports have a flexible sole, 
+                    proper grip,ability absorb impact.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="https://orionfootwearltd.com/images/media/2024/01/F9reY17703.jpg" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>Formal Shoes</h2>
+                <h3>$499.99</h3>
+                <p>
+                    Formal shoes offer elegance with sleek design, perfect for office 
+                    and special occasions.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.IxFm4w3f9eS7qc7En9HU_QHaHa?pid=Api&P=0&h=180" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>Loafer Shoes</h2>
+                <h3>$599.99</h3>
+                <p>
+                    Formal shoes offer elegance with sleek design, perfect for office 
+                    and special occasions.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.ORS_F9690ci68hj9rGp8vQHaJ4?pid=Api&P=0&h=180" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>Sports Shoes</h2>
+                <h3>$699.99</h3>
+                <p>
+                    Formal shoes offer elegance with sleek design, perfect for office 
+                    and special occasions.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+   
+ <section id="productsec" class="product">
+    <h1>Womens Shoes Collection</h1>
+
+    <div class="card-container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.Ty8dgZy9Ht7JeiisBBySowHaHa?pid=Api&P=0&h=180" alt="Sneakers">
+            <div class="card-body">
+                <h2>Casual Shoes</h2>
+                <h3>$399.99</h3>
+                <p>These shoes a
+                    Casual shoes are footwear designed for daily use, comfort, and relaxed style. 
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="https://geox-cdn.thron.com/delivery/public/thumbnail/geox/EC_D828UC000FMC8191_100/crzcqo/std/1024x1024/EC_X1722_100.jpg" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>Heels Shoes</h2>
+                <h3>$499.99</h3>
+                <p>
+                    Heels shoes are footwear that have a raised heel at the back, making the wearer look taller and more stylish.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.cps8j6_-aq0cJgqhqT-LAwHaHa?pid=Api&P=0&h=180" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>Flats Shoes</h2>
+                <h3>$599.99</h3>
+                <p>
+                   Flat shoes are footwear that have a very low or no heel, making them comfortable for everyday use.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.E_-VzwfTziR5nQ_jI0O4EQHaHa?pid=Api&P=0&h=180" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>Boots Shoes</h2>
+                <h3>$699.99</h3>
+                <p>
+                    Boots are a type of footwear that cover the foot and extend up the ankle or the ankle higher (calf or knee).
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="product3sec" class="product3">
+    <h1>Kids Shoes Collection</h1>
+
+    <div class="card-container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="https://image.made-in-china.com/2f0j00gsUVGlPFbmrW/2022-2lightweight-and-Breathable-Fly-Weave-Upper-Sneakers-Leather-2022-Boy-Kids-Shoes-Children.jpg" alt="Sneakers">
+            <div class="card-body">
+                <h2>Snackers Shoes</h2>
+                <h3>$399.99</h3>
+                <p>Kids sneakers shoes are comfortable and lightweight shoes designed for children to wear during playing, running, and daily activities.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2024/2/385170732/QP/MW/TT/42970810/sky-blue-kids-flip-flop-sandals-1000x1000.jpeg" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>flip flop Shoes</h2>
+                <h3>$199.99</h3>
+                <p>
+                    Kids flip-flop shoes are lightweight, open footwear with a flat sole and a Y-shaped strap that fits between the toes.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="https://www.walkaroo.in/cdn/shop/files/wv502-black-kids_4__1_1_1b7eb1ae-d03a-49f7-af80-6562a20b98d9.jpg?v=1740585886&width=900" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>School Shoes</h2>
+                <h3>$299.99</h3>
+                <p>
+                  Kids school shoes are specially designed footwear worn by children as part of their school uniform.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="https://img.joomcdn.net/0ee4671f7bb177579b96513e05339ce53892f73e_original.jpeg" alt="Formal Shoes">
+            <div class="card-body">
+                <h2>Casual Shoes</h2>
+                <h3>$499.99</h3>
+                <p>
+                    Casual shoes are comfortable and stylish shoes worn for everyday use and informal and informal occasions.
+                </p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>

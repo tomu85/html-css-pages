@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>structure</title>
+    <style>
+    *{
+     margin: 0%;
+     padding: 0%;
+     box-sizing: border-box;
+    }
+     .main{
+        height: 700px;
+        width: 900px;
+        display: grid;
+          grid-template-columns: repeat(3 , 1fr);
+        grid-template-rows: repeat(4 , 1fr);
+        row-gap: none;
+        column-gap: none;
+     }
+     .item{
+         background-color: antiquewhite;
+     }
+      .main:nth-child(even){
+        background-color: yellow;
+     }
+     .img1{
+      grid-column-start: 1;
+      grid-column-end: 4;
+     
+     }
+     .img2{
+         grid-column-start: 2;
+         grid-column-end: 1;
+     }
+     .img3{
+        grid-row-start: 3;
+        grid-row-end: 2;
+     }
+     .img4{
+        grid-row: span 2;
+     }
+        .img5{
+            grid-column: span 4;
+        }
+        .img6{
+            grid-row:span 3;
+        }
+    </style>
+</head>
+<body>
+      
+      <div class="main">
+      <div class="items img1"><img src="https://tse1.mm.bing.net/th/id/OIP.Oy7zgXa-9t7R3FxHYJNx7wHaE4?pid=Api&P=0&h=180-" alt="img"></div>
+      <div class="items img2"><img src="https://tse1.mm.bing.net/th/id/OIP.f3EnB7xHMNUeBw19cx2FAgAAAA?pid=Api&P=0&h=180-" alt="img"></div>
+      <div class="items img3"><img src="https://tse3.mm.bing.net/th/id/OIP.wip0Sy20T2zWFL0LQLSJXAHaHa?pid=Api&P=0&h=180-" alt="img"></div>
+      <div class="items img4"><img src="https://tse4.mm.bing.net/th/id/OIP.SO5vN4B8TkcocmiYR_i37QHaHa?pid=Api&P=0&h=180-" alt="img"></div>
+      <div class="items img5"><img src="https://tse1.mm.bing.net/th/id/OIP.Kulg8D3k2oDH8BkReVqikwHaHa?pid=Api&P=0&h=180-" alt="img"></div>
+      <div class="items img6"><img src="https://tse2.mm.bing.net/th/id/OIP.FQFbOW_ESmYJvjhO-tZH6wHaE8?pid=Api&P=0&h=180-" alt="img"></div> 
+
+
+
+
+      </div>
+
+
+
+
+
+</body>
+</html>

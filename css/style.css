@@ -1,0 +1,21 @@
+h1{
+    color: red; background-color: rgb(22, 3, 3);
+}
+
+p{
+    color: blue; background-color: rgb(23, 4, 4);
+}
+
+.intro{
+    color: green; background-color: aquamarine;
+}
+
+#btn1{
+    color: blueviolet;
+    background-color: black;
+}
+
+div h1 span{
+    color: rgb(241, 239, 244); background-color: rgb(159, 131, 228);
+}
+    

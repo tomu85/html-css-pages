@@ -1,0 +1,58 @@
+ * {
+            margin: 0%;
+            padding: 0%;
+        }
+.main {
+      height: 100vh;
+      width: 100vw;
+      background-color: blueviolet;
+    }
+
+    .header {
+      height: 8%;
+      width: 100vw;
+      display: flex;
+       border: solid 2px;
+      justify-content: space-between;
+    }
+
+    .list {
+      display: flex;
+      justify-content: center;
+      height: 100%;
+      width: 30%;
+      gap: 8px;
+      list-style: none;
+      border: solid 1px;
+      align-items: center;
+    }
+
+    .logo {
+      height: 100%;
+      width: 15%;
+      text-align: center;
+      justify-content: center;
+      border: solid 1px;
+
+    }
+
+    li {
+      border: solid 1px;
+      padding: 5px;
+    }
+
+    .logo-text {
+      font-size: 20px;
+      padding-top: 18px;
+
+    }
+
+    .section {
+      height: 70%;
+      width: 100vw;
+      border: solid 1px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+    }

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      *{
+        margin: 0%;
+        padding: 0%;
+      }
+      .main{
+         height: 400px;
+         width: 400px;
+         background-color:#dadada;
+         margin: auto;
+         
+      }
+      button{
+        padding: 10px 25px;
+        margin: 100px 100px;
+      }
+      button:hover{
+         background-color: black;
+         color: white;
+         transform: scale(2);
+      }
+    
+      .box{
+         height: 400px;
+         width: 400px;
+        border: 1px solid black;
+      }
+      .insidebox{
+         height: 100px;
+         width: 100px;
+         background-color: black;
+         transition: 0.4s ease;
+        animation:MovingBox 5s ease 5 ;
+      }
+       @keyframes MovingBox {
+         0%{
+            transform: translate(0 , 0);
+         }
+         25%{
+            transform: translate(300px , 0);
+         }
+         50%{
+            transform: translate(300px , 300px);
+         }
+         75%{
+            transform: translate(0 , 300px);
+         }
+         100%{
+            transform: translate(0 , 0);
+         }
+       }
+    </style>
+</head>
+<body>
+       
+     <div class="main">
+     <button>click me</button>
+     </div>
+
+     <div class="box">
+      <div class="insidebox"></div>
+     </div>
+
+
+
+</body>
+</html>
