@@ -16,6 +16,7 @@
         body {
             height: 100%;
             width: 100%;
+            overflow-x: hidden;
         }
 
         .container {
@@ -56,6 +57,7 @@
             list-style: none;
             align-items: center;
         }
+        
 
         a {
             font-size: 1.3rem;
@@ -66,7 +68,7 @@
         }
 
         #hero {
-            height: 800px;
+            height: 650px;
             background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
                 url(https://tse2.mm.bing.net/th/id/OIP.PtRwHX-XhuoMfTxlIVDjEwHaEK?pid=Api&P=0&h=180);
             background-repeat: no-repeat;
@@ -86,12 +88,50 @@
         #herosection h2 {
             font-size: 3rem;
         }
+         #herosection h2 span {
+         display: inline-block;
+         animation: autoRotate 1s linear infinite;
+         }
+
 
         #herosection p {
             font-size: 2rem;
             text-align: justify;
-            padding: 20px;
+            padding: 30px;
         }
+
+        /* *******************media query***************************** */
+        @media (min-width:320px) and (max-width:479px){
+
+        }
+         @media (min-width:480px) and (max-width:767px){
+            
+        }
+         @media (min-width:320px) and (max-width:1023px){
+             a {
+           display: none;
+             }
+            #hero {
+            height: 650px;
+           height: auto;
+        }
+
+        
+        }
+         @media (min-width:1023px) and (max-width:1200px){
+            
+        }
+
+
+        @keyframes autoRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(20deg);
+    }
+}
+        
     </style>
 </head>
 
@@ -103,7 +143,7 @@
                 <img src="./Metallic _TOMESHWAR_ logo design.png" alt="img">
             </div>
             <div id="nav">
-                <a href="#">Home</a>
+                <a href="#hero">Home</a>
                 <a href="#">About Me</a>
                 <a href="#">Project</a>
                 <a href="#">Certificate</a>
@@ -113,13 +153,18 @@
             <main>
                 <section id="hero">
                     <div id="herosection">
-                        <h2>Hello I am 👋</h2>
+                        <h2>Hello I am <span>👋</span></h2>
                         <h2>TOMESHWAR KUMAR</h2>
                         <P>I dedicated and creative individual who has a strong interest in technology, innovation, and
                             continuous learning. He believes in improving his skills through practical experience and
                             real-world projects.</P>
                     </div>
                 </section>
+
+                <!-- <div class="aboutus">
+                    <h1>About me</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis placeat aliquam sunt nesciunt fugit quam accusamus dicta aspernatur repellendus deleniti reiciendis quas rem, accusantium numquam dolor ullam? Explicabo, nostrum deleniti.</p>
+                </div> -->
             </main>
         </div>
     </div>
